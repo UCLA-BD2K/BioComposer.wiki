@@ -8,7 +8,7 @@
      - Convert to Wiki Markdown
 - [How to Contribute] (https://github.com/UCLA-BD2K/GeneWiki/wiki/Contributing--(for-Developers))
 - Feature Documentation
-     - Edit in WYSIWYG
+     - [Edit in WYSIWYG] (https://github.com/UCLA-BD2K/GeneWiki/wiki/Edit-in-WYSIWYG)
      - [Search Pubmed] (https://github.com/UCLA-BD2K/GeneWiki/wiki/Search-Pubmed-Database) 
      - Save Documents
      - Import from Wikipedia

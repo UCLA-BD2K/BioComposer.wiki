@@ -1,1 +1,2 @@
--[Home](https://github.com/)
+- [Home](https://github.com/UCLA-BD2K/GeneWiki/wiki)
+- [Getting Started] (https://github.com/UCLA-BD2K/GeneWiki/wiki/Getting-Started)

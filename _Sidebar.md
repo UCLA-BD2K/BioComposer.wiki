@@ -1,2 +1,14 @@
 - [Home](https://github.com/UCLA-BD2K/GeneWiki/wiki)
 - [Getting Started] (https://github.com/UCLA-BD2K/GeneWiki/wiki/Getting-Started)
+- How to Use 
+     - Edit in WYSIWYG
+     - Search Pubmed 
+     - Save Documents
+     - Import from Wikipedia
+     - Convert to Wiki Markdown
+- Feature Documentation
+     - Edit in WYSIWYG
+     - Search Pubmed 
+     - Save Documents
+     - Import from Wikipedia
+     - Convert to Wiki Markdown

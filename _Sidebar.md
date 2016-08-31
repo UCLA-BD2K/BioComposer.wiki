@@ -6,6 +6,7 @@
      - Save Documents
      - Import from Wikipedia
      - Convert to Wiki Markdown
+- [How to Contribute] (https://github.com/UCLA-BD2K/GeneWiki/wiki/Contributing--(for-Developers))
 - Feature Documentation
      - Edit in WYSIWYG
      - Search Pubmed 

@@ -1,1 +1,1 @@
-# Bio Curator : Dev Box Set Up (Mac)
+# Bio Curator 

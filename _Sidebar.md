@@ -1,15 +1,9 @@
 - [Home](https://github.com/UCLA-BD2K/GeneWiki/wiki)
 - [Getting Started] (https://github.com/UCLA-BD2K/GeneWiki/wiki/Getting-Started)
-- How to Use 
-     - Edit in WYSIWYG
-     - Search Pubmed 
-     - Save Documents
-     - Import from Wikipedia
-     - Convert to Wiki Markdown
 - [How to Contribute] (https://github.com/UCLA-BD2K/GeneWiki/wiki/Contributing--(for-Developers))
 - Feature Documentation
      - [Edit in WYSIWYG] (https://github.com/UCLA-BD2K/GeneWiki/wiki/Edit-in-WYSIWYG)
      - [Search Pubmed] (https://github.com/UCLA-BD2K/GeneWiki/wiki/Search-Pubmed-Database) 
      - [Save Documents](https://github.com/UCLA-BD2K/GeneWiki/wiki/Save-Documents) 
-     - Import from Wikipedia
+     - [Import from Wikipedia] (https://github.com/UCLA-BD2K/GeneWiki/wiki/Import-From-Wikipedia)
      - Convert to Wiki Markdown

@@ -10,6 +10,6 @@
 - Feature Documentation
      - [Edit in WYSIWYG] (https://github.com/UCLA-BD2K/GeneWiki/wiki/Edit-in-WYSIWYG)
      - [Search Pubmed] (https://github.com/UCLA-BD2K/GeneWiki/wiki/Search-Pubmed-Database) 
-     - Save Documents
+     - [Save Documents](https://github.com/UCLA-BD2K/GeneWiki/wiki/Save-Documents) 
      - Import from Wikipedia
      - Convert to Wiki Markdown
